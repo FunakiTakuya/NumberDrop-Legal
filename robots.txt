@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://funakitakuya.github.io/NumberDrop-Legal/sitemap.xml

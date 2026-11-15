@@ -1,0 +1,24 @@
+# GitHub Pages (Jekyll) — Number Drop legal / support
+
+title: Number Drop
+description: >-
+  Privacy policy and support for Number Drop, a falling-number puzzle
+  where same-color blocks sum to a target.
+url: "https://funakitakuya.github.io"
+baseurl: "/NumberDrop-Legal"
+lang: ja
+locale: ja_JP
+
+theme: jekyll-theme-primer
+
+plugins:
+  - jekyll-seo-tag
+
+include:
+  - sitemap.xml
+  - robots.txt
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
